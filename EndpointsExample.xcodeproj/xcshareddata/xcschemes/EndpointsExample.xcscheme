@@ -20,6 +20,20 @@
                ReferencedContainer = "container:EndpointsExample.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "ExampleKitPreviews"
+               BuildableName = "ExampleKitPreviews"
+               BlueprintName = "ExampleKitPreviews"
+               ReferencedContainer = "container:ExampleKit">
+            </BuildableReference>
+         </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <TestAction
@@ -34,31 +48,10 @@
             parallelizable = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "82BA52FC29DEE35D00F7726A"
-               BuildableName = "EndpointsExampleTests.xctest"
-               BlueprintName = "EndpointsExampleTests"
-               ReferencedContainer = "container:EndpointsExample.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-         <TestableReference
-            skipped = "NO"
-            parallelizable = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "82BA530629DEE35D00F7726A"
-               BuildableName = "EndpointsTestbedUITests.xctest"
-               BlueprintName = "EndpointsTestbedUITests"
-               ReferencedContainer = "container:EndpointsExample.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "EndpointsTests"
-               BuildableName = "EndpointsTests"
-               BlueprintName = "EndpointsTests"
-               ReferencedContainer = "container:..">
+               BlueprintIdentifier = "ExampleKitTests"
+               BuildableName = "ExampleKitTests"
+               BlueprintName = "ExampleKitTests"
+               ReferencedContainer = "container:ExampleKit">
             </BuildableReference>
          </TestableReference>
       </Testables>
