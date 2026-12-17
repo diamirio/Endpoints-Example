@@ -27,8 +27,15 @@ struct Services {
     let tokens: SessionTokens
 
     init() {
-        // The log shows each request, so it is switched on here for the whole app.
-        pokeAPI = Client(baseURL: PokemonAPI.baseURL, middleware: [LoggingMiddleware()])
+        // Before Endpoints 5, each API needed a `Session` and a `Client` type that overrode `encode` and
+        // `validate`. Now one `Client` is configured with values: middleware wraps the network call and
+        // validators check each response before it is parsed.
+        pokeAPI = Client(
+            baseURL: PokemonAPI.baseURL,
+            middleware: [LoggingMiddleware()],
+            // This is the default. Add your own ResponseValidator here, for example for a maintenance page.
+            validators: [StatusCodeValidator()]
+        )
 
         // httpbin issues no tokens. This stands in for the call that exchanges a refresh token.
         let tokens = SessionTokens(fetchToken: { "token-\(UUID().uuidString.prefix(8))" })

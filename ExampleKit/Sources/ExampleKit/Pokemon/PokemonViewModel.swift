@@ -29,7 +29,7 @@ final class PokemonViewModel: ObservableObject {
             let response = try await client.send(GetPokemon(name: name))
             state = .loaded(response.value, statusCode: response.statusCode)
         } catch is CancellationError {
-            // The screen went away or a newer search replaced this one. Nobody waits for a message.
+            // The task was cancelled, for example because the screen went away. There is no message to show.
             state = .idle
         } catch let error as EndpointsError {
             state = .failed(message(for: error))

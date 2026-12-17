@@ -4,12 +4,11 @@ import Endpoints
 import Foundation
 
 public enum PokemonAPI {
-    // The base URL ends with a slash. Without it, resolving "pokemon/pikachu" would replace "v2"
-    // instead of appending to it.
+    // End with a slash, or "pokemon/pikachu" resolves against /api/ and drops "v2".
     public static let baseURL = URL(string: "https://pokeapi.co/api/v2/")!
 }
 
-struct Pokemon: Decodable, Sendable, Equatable {
+struct Pokemon: Codable, Sendable, Equatable {
     let id: Int
     let name: String
     let height: Int

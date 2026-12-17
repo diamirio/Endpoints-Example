@@ -12,7 +12,8 @@ An iOS app that shows how to use [Endpoints](https://github.com/diamirio/Endpoin
 
 | Feature | File |
 |---|---|
-| `Client(baseURL:middleware:validators:)` and `client.send(call)` | [PokemonViewModel.swift](ExampleKit/Sources/ExampleKit/Pokemon/PokemonViewModel.swift), [RootView.swift](ExampleKit/Sources/ExampleKit/RootView.swift) |
+| `Client(baseURL:middleware:validators:)` | [RootView.swift](ExampleKit/Sources/ExampleKit/RootView.swift) |
+| `client.send(call)` and `Response` | [PokemonViewModel.swift](ExampleKit/Sources/ExampleKit/Pokemon/PokemonViewModel.swift) |
 | `Call` with `JSONParser` and a snake case key | [PokemonAPI.swift](ExampleKit/Sources/ExampleKit/Pokemon/PokemonAPI.swift) |
 | `JSONEncodedBody(encodable:)`, which throws | [FeedbackAPI.swift](ExampleKit/Sources/ExampleKit/Feedback/FeedbackAPI.swift) |
 | `TokenProvider` actor | [SessionTokens.swift](ExampleKit/Sources/ExampleKit/Account/SessionTokens.swift) |

@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		FA5E00012F000001001A0001 /* ExampleKit in Frameworks */ = {isa = PBXBuildFile; productRef = FA5E00022F000001001A0001 /* ExampleKit */; };
-		FA1376DA2E97849000AB27E1 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = FA1376D92E97848C00AB27E1 /* .gitignore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -86,7 +85,6 @@
 			);
 			fileSystemSynchronizedGroups = (
 				FA07EB582E977E6900D9EA84 /* EndpointsExample */,
-				FA1376D42E9783AA00AB27E1 /* .github */,
 			);
 			name = EndpointsExample;
 			packageProductDependencies = (
@@ -137,7 +135,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				FA1376DA2E97849000AB27E1 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
